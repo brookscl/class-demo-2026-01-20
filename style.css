@@ -1,0 +1,9 @@
+ul {
+    list-style-type: none; /* Hides the bullets */
+    padding: 0;           /* Removes default padding */
+    margin: 0;            /* Removes default margin */
+}
+
+.completed {
+    text-decoration: line-through; /* Strikethrough for completed items */
+}
