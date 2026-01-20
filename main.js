@@ -13,3 +13,14 @@ function modifyText() {
 }
 
 button.addEventListener("click", modifyText);
+
+// Modify a label to strikethrough when a checkbox is checked
+function toggleStrikethrough(checkbox) {
+    const label = checkbox.nextElementSibling;
+    if (checkbox.checked) {
+        label.classList.add('completed');
+    } 
+    else {
+        label.classList.remove('completed');
+    }
+}

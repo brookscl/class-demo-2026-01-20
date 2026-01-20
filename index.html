@@ -1,15 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
     <title>Starting with HTML, CSS and JS</title>
   </head>
   <body>
     <h1>Start with HTML, CSS and Javascript</h1>
+    <h2>To-Do List</h2>
+    <ul>
+      <li>
+        <input type="checkbox" id="task1" onclick="toggleStrikethrough(this)" />
+        <label for="task1">Task 1</label>
+      </li>
+      <li>
+        <input type="checkbox" id="task2" onclick="toggleStrikethrough(this)" />
+        <label for="task2">Task 2</label>
+      </li>
+      <li>
+        <input type="checkbox" id="task3" onclick="toggleStrikethrough(this)" />
+        <label for="task3">Task 3</label>
+      </li>
+    </ul>
     <button id="myButton">Click Me</button>
     <script src="main.js"></script>
   </body>
